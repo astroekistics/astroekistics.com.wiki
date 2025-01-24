@@ -1,0 +1,3 @@
+1. Introduction to SELSS Socio-Ecological Life Support Systems (SELSS) are innovative frameworks designed to integrate human life and culture into a closed-loop ecological system within a controlled environment, or "shell." SELSS addresses challenges of life support in constrained environments, such as space settlements or Earth-based arcologies, by relying on human action to regulate ecological and environmental functions. It envisions a shift from automation-dependent systems to a more organic, participatory relationship between humans and their environment.
+2. Core Principles of SELSS
+Ecological Integration: 
